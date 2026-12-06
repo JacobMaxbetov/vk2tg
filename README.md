@@ -2,7 +2,7 @@
 
 Мост **VK Messenger → Telegram**.
 
-Status: Working (4th December 2026)
+Status: Working (6th December 2026)
 
 Один файл. Поднимает Chromium (Playwright), один раз логинишься в VK (сессия сохраняется), дальше слушает Long Poll-апдейты `10004` / `10005` и пересылает сообщения в Telegram.
 
